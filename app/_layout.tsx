@@ -4,7 +4,7 @@ import React from 'react'
 function _layout() {
   return (
     <View>
-      <Text>_layout</Text>
+      <Text>Hello React Native</Text>
     </View>
   )
 }
